@@ -20,7 +20,7 @@ And so, the real question is this: which one is _actually_ better?
 
 What I do know, is that both are quite weak hash functions. But giving credit to context, they probably struck a balance between performance and efficiency in hash tables on limited hardware like the PDP-10 or 68000-based machines.
 
-Performing the multiplication of 32 would be implemented using 5 left shifts. It should be noted that each individual shift takes a certain amount number of CPU cycles. And from that, to achieve a multiplication of 31 or 33, a single addition or subtraction of the multiplied term is performed.
+Performing the multiplication of 32 would be implemented using 5 left shifts. It should be noted that each subsequent bit shift takes some amount of additional CPU cycles. And from that, to achieve a multiplication of 31 or 33, a single addition or subtraction of the multiplied term is performed.
 
 I strongly consider `hash << 7` to be a massive improvement over `hash << 5`, but that's getting ahead of myself.
 
