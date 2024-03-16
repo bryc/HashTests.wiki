@@ -31,3 +31,26 @@ One clue that may help us, is to actually look at the context in which the hash 
 Most importantly, it appears that the hash result is made to fit a hash table's size by using the modulo operation. So if the hash is 404,117,934 but the hash table size is 100, then the final hash that gets used in the table is 34.
 
 I rejected this idea, because such an operation must certainly result in increased collisions. But a 32-bit hash function would otherwise require 4 GiB of memory to be able to fit all possible 32-bit hashes, so maybe there is some wisdom in not rejecting the old ways.
+
+
+
+****
+
+# For later (similar question)
+
+Given this hash function:
+
+```c
+hash += nextChar; hash *= 129; 
+```
+
+
+And this one:
+
+```c
+hash ^= nextChar; hash *= 129; 
+```
+
+Can we objectively find out which is generally superior?
+
+Note that this is equivalent to the `hash += hash << 7` mentioned earlier.
