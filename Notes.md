@@ -1,3 +1,12 @@
+# Main Goals
+
+* Try to understand why `sqrt(mean)` seems to work. Try to see why 16-bit hashes break; look into 24-bit hashes. Look into modulo hash table sizes.
+  * Study statistics properly.
+* Port JS tests to C. Build on this concept of finding edge cases that break certain hashes.
+* Deeply test a hash function without changing its initial seed. (Prevent "Bad Seeds" from affecting our results)
+* Develop ways to compare one _slightly different_ hash function to another.
+
+
 # Simple Questions
 
 In the year 1981, this hash function was put into Gosling's Emacs:
