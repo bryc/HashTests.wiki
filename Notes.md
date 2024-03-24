@@ -1,3 +1,5 @@
+# Simple Questions
+
 In the year 1981, this hash function was put into Gosling's Emacs:
 
 ```c
