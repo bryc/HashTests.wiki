@@ -12,6 +12,8 @@ But the idea is that we can potentially write an algorithm to randomly pick a se
 
 So I'm 'archiving' this stable version of this code in the Wiki rather than the repo, temporarily.
 
+Also big up to these commands `wc -L *.txt` and `grep ".\{88\}" *.txt` for helping me identify excessively long lines in millions-long txt files.
+
 
 ```c
 #include <stdio.h>
